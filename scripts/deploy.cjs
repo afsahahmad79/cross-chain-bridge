@@ -23,7 +23,10 @@ async function main() {
 
     console.log("Chain A deployed:");
     console.log(`  MockToken:  ${tokenAddress}`);
-    console.log(`  LockBridge: ${lockBridgeAddress}\n`);
+    console.log(`  LockBridge: ${lockBridgeAddress}`);
+    console.log("  Add to frontend/.env:");
+    console.log(`  VITE_CHAIN_A_LOCK_BRIDGE_ADDRESS=${lockBridgeAddress}`);
+    console.log(`  VITE_CHAIN_A_TOKEN_ADDRESS=${tokenAddress}\n`);
   }
 
   if (networkName === "baseSepolia" || networkName === "hardhat" || networkName === "localhost") {
@@ -43,7 +46,10 @@ async function main() {
     console.log("Chain B deployed:");
     console.log(`  WrappedToken: ${wrappedTokenAddress}`);
     console.log(`  MintBridge:   ${mintBridgeAddress}`);
-    console.log("  WrappedToken.bridge set to MintBridge\n");
+    console.log("  WrappedToken.bridge set to MintBridge");
+    console.log("  Add to frontend/.env:");
+    console.log(`  VITE_CHAIN_B_MINT_BRIDGE_ADDRESS=${mintBridgeAddress}`);
+    console.log(`  VITE_CHAIN_B_WRAPPED_TOKEN_ADDRESS=${wrappedTokenAddress}\n`);
   }
 }
 

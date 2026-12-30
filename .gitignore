@@ -8,6 +8,10 @@ coverage/
 coverage.json
 typechain-types/
 
+# Frontend build output
+frontend/dist/
+frontend/dist-qa/
+
 # Environment variables (keep .env.example tracked)
 .env
 .env.*

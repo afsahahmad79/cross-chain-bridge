@@ -18,7 +18,7 @@ module.exports = {
   networks: {
     hardhat: {},
     sepolia: {
-      url: process.env.CHAIN_A_RPC || "https://rpc.sepolia.org",
+      url: process.env.CHAIN_A_RPC || "https://ethereum-sepolia-rpc.publicnode.com",
       chainId: 11155111,
       accounts,
     },

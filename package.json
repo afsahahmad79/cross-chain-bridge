@@ -8,7 +8,13 @@
     "deploy:local": "hardhat run scripts/deploy.cjs",
     "deploy:sepolia": "hardhat run scripts/deploy.cjs --network sepolia",
     "deploy:baseSepolia": "hardhat run scripts/deploy.cjs --network baseSepolia",
-    "relayer": "node relayer/relayer.mjs"
+    "relayer": "node relayer/relayer.mjs",
+    "frontend:install": "npm --prefix frontend install",
+    "dev": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "preview": "npm --prefix frontend run preview",
+    "test:frontend": "npm --prefix frontend test",
+    "test:all": "npm test && npm run test:frontend"
   },
   "dependencies": {
     "@openzeppelin/contracts": "^5.0.0",
