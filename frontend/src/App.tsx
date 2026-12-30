@@ -5,7 +5,6 @@ import {
   LockKeyhole,
   Percent,
   RefreshCw,
-  Settings2,
   ShieldCheck,
   Zap,
 } from "lucide-react";
@@ -17,7 +16,6 @@ import { Toasts } from "./components/Toasts";
 import {
   CHAIN_LIST,
   CHAINS,
-  isBridgeConfigured,
   type ChainConfig,
 } from "./config/chains";
 import { useBridgeSnapshot } from "./hooks/useBridgeSnapshot";
@@ -26,8 +24,6 @@ import { useWallet } from "./hooks/useWallet";
 import { explorerTxUrl } from "./lib/bridge";
 import { formatTokenAmount } from "./lib/format";
 import type { BridgeTransfer, ChainHealth, ChainKey, ToastMessage } from "./types";
-
-const BRIDGE_CONFIGURED = isBridgeConfigured();
 
 const HOW_IT_WORKS = [
   {
@@ -172,22 +168,6 @@ export default function App() {
       />
 
       <main className="page">
-        {!BRIDGE_CONFIGURED && (
-          <div className="config-banner" role="status">
-            <span className="config-banner__icon" aria-hidden="true">
-              <Settings2 size={18} />
-            </span>
-            <div className="config-banner__text">
-              <strong>Bridge contracts aren&apos;t connected yet.</strong>
-              <span>
-                Add your deployed addresses to <code>frontend/.env</code> (start from{" "}
-                <code>frontend/.env.example</code>) to enable live transfers. The README walks
-                through deployment in a few commands.
-              </span>
-            </div>
-          </div>
-        )}
-
         <section className="hero">
           <div className="hero-copy">
             <div className="eyebrow">
